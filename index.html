@@ -77,11 +77,11 @@
             <div class="top">
               <div class="item-1">
                 <p class="grey">Receipt</p>
-                <p class="small"><i>№</i> MS-2026</p>
+                <p class="small"><i>№ &nbsp;</i>&nbsp;MS-2026</p>
               </div>
 
               <div class="item-2">
-                <p>Your stay</p>
+                <p class="left">Your stay</p>
                 <p class="small">0421-AH</p>
               </div>
             </div>
@@ -122,45 +122,33 @@
             <hr>
 
 
-            <!--<div class="bills">
-              <div class="bill-items">
-                <p>Room · La Garrigue · 4 nights</p>
-                <p>€ 620.00</p>
+            <div class="bottom">
+              <div class="total">
+                <p class="left">Total paid</p>
+                <p class="right">€ 730.40</p>
               </div>
-              <div class="bill-items">
-                <p> Breakfast · 2 guests</p>
-                <p>€ 96.00</p>
-              </div>
-              <div class="bill-items">
-                <p class="tax">Tourist tax</p>
-                <p class="tax">€ 14.40</p>
+              <!--Barcode image-->
+              <div class="barcode">
+                <p class="left">Paid · Wise · GBP</p>
+                <img src="assets/images/icon-barcode.svg" alt="barcode" class="right">
               </div>
             </div>
-            <hr>
-            <div class="bill-summary">
-              <div class="total">
-                <p class="item">Total paid</p>
-                <p class="price">€ 730.40</p>
-              </div>
-              <!-- Barcode image 
-              <div class="barcode">
-                <p>Paid · Wise · GBP</p>
-                <img src="assets/images/icon-barcode.svg" alt="barcode">
-              </div>
-            </div>-->
           </div>
+
           <div class="card host-note">
             <!-- Note from host card -->
              <hr>
             <header>
-              <p>Welcome</p>
+              <p>Welcome Card</p>
               <img src="assets/images/icon-sun.svg" alt="sun icon">
             </header>
-            <p>A note from your host,</p>
-            <p>Margaux.</p>
-            <p>We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.</p>
-            <p>Room</p>
-            <p>La Garrigue</p>
+            <p class="gold"><i>A note from your host</i>,</p>
+            <p class="xlarge"><i>Margaux</i>.</p>
+            <p class="normal">We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.</p>
+            <div class="room">
+              <p class="small">Room</p>
+              <p class="large">La Garrigue</p>
+            </div>
           </div>
           <!-- Booking cards end -->
         </section>
@@ -172,10 +160,10 @@
         <div class="item-1">
           <div class="head-1">
             <div class="div">
-              <img src="assets/images/icon-key.svg" alt="key icon">
-              <p>Arrival</p>
+              <img src="assets/images/icon-key.svg" alt="key icon" class="orange">
+              <p id="orange">Arrival</p>
             </div>
-            <p>01</p>
+            <p id="orange" class="number">01</p>
           </div>
           <div class="body">
             <p class="big">  Check-in from 15:00</p>
@@ -186,29 +174,41 @@
 
         <!-- Wifi -->
         <div class="item-1">
-          <div class="head-2">
-            <img src="assets/images/icon-wifi.svg" alt="wifi">
-            <p>Wifi</p>
-            <p>02</p>
+          <div class="head-1">
+            <div class="div">
+              <img src="assets/images/icon-wifi.svg" alt="wifi" class="blue">
+              <p id="blue">Wifi</p>
+            </div>
+            <p id="blue" class="number">02</p>
           </div>
-          <div class="box">
-            <p class="box-1">Network</p>
-            <p class="box-2">Le Soleil · Guest</p>
+          <div class="body">
+            <p class="big">Le Soleil · Guest</p>
+            <p class="small">Password below</p>
           </div>
-          <div class="box">
-            <p class="box-1">Password</p>
-            <p class="box-2">soleil-2026 Copy</p>
+
+          <div class="box-container">
+            <div id="box">
+                <p class="left">Network</p>
+                <p class="right">Le Soleil · Guest</p>
+              </div>
+              <div id="box">
+                <p class="left">Password</p>
+                <div class="box-1">
+                  <p class="right">soleil-2026</p>
+                  <span>COPY</span>
+                </div>
+              </div>
           </div>
         </div>
         
         <!-- Breakfast -->
         <div class="item-1">
-          <div class="head-3">
+          <div class="head-1">
             <div class="div">
-              <img src="assets/images/icon-breakfast.svg" alt="breakfast icon">
-              <p>Breakfast</p>
+              <img src="assets/images/icon-breakfast.svg" alt="breakfast icon" class="pink">
+              <p id="pink">Breakfast</p>
             </div>
-            <p>03</p>
+            <p id="pink" class="number">03</p>
           </div>
           <div class="body">
             <p class="big">Served 8 - 10:30</p>
