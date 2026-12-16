@@ -391,8 +391,11 @@ header .main .color {
 
 .host-note hr{
     color: #7b746c;
-    margin-top: 0;
+    margin-top: .5rem;
+    border: none;
+    border-top: 1.5px dashed rgba(255, 255, 255, 0.35);
 }
+
 
 .host-note header {
     padding: .5rem 0 0 0;
@@ -466,7 +469,7 @@ header .main .color {
 
 .main-flex-2 .item-1 .head-1 .number {
     margin-left: auto;
-    font-size: x-large;
+    font-size: xx-large;
 }
 
 .main-flex-2 .item-1 .head-1 .div {
@@ -497,15 +500,22 @@ header .main .color {
 
 #orange {
     color: #a33d17;
+    text-transform: uppercase;
 }
 
 #blue {
     color: #5669c7;
+    text-transform: uppercase;
 }
 
 #pink {
     color: #c14b73;
+    text-transform: uppercase;
 }
+
+/*#title {
+    font-size: small;
+}*/
 
 .main-flex-2 .item-1 .body {
     display: flex;
@@ -517,6 +527,7 @@ header .main .color {
 
 .main-flex-2 .item-1 .body .big {
     font-size: x-large;
+    font-family: "Fraunces", serif;;
 }
 
 .main-flex-2 .item-1 .body .small {
@@ -525,9 +536,9 @@ header .main .color {
 }
 
 .main-flex-2 .item-1 .body .description{
-    font-size: .9rem;
+    font-size: .8rem;
     color: #7b746c;
-
+    font-family: "DM Sans", sans-serif;
 }
 
 .main-flex-2 .item-1 .box-container {
@@ -550,14 +561,18 @@ header .main .color {
 
 .main-flex-2 .item-1 #box .left {
     text-transform: uppercase;
-    font-size: smaller;
+    font-size: .8rem;
     color: #7b746c;
+    font-family: "DM Mono", monospace;
+    letter-spacing: .01rem;
 }
 
 
 .main-flex-2 .item-1 #box .right {
     margin-left: auto;
-    font-size: smaller;
+    font-size: .7rem;
+    font-family: "DM Sans", sans-serif;
+    color: #313130;
 }
 
 .main-flex-2 .item-1 #box .box-1 {
@@ -566,8 +581,8 @@ header .main .color {
     justify-content: center;
     align-items: center;
     margin-left: auto;
-    font-size: smaller;
-    gap: .5rem;
+    gap: .7rem;
+    font-family: "DM Sans", sans-serif;
 }
 
 .main-flex-2 .item-1 #box .box-1 span {
@@ -575,4 +590,7 @@ header .main .color {
     border-radius: 1rem;
     padding: .01rem .2rem;
     color: #7b746c;
+    font-family: "DM Sans", sans-serif;
+    font-size: xx-small;
+
 }
