@@ -30,7 +30,7 @@ body {
 
 .logo {
     display: flex;
-    justify-content: center;
+    justify-content: start;
     align-items: center;
     height: fit-content;
     width: 100%;
@@ -57,6 +57,11 @@ body {
 hr {
     width: 100%;
     margin: .5rem 0;
+}
+
+.navbar {
+    height: fit-content;
+    width: 100%;
 }
 
 nav {
@@ -679,24 +684,30 @@ header .main .color {
         display: flex;
     }
 
-    .menu-open {
+    .menu {
+        height: 1.5rem;
+        width: 1.5rem;
         padding: .4rem .4rem .3rem .4rem;
         border: 1px solid #7b746c;
         border-radius: .3rem;
         background-color: silver;
     }
 
-    .menu-close {   
-        display: block;
-        padding: .4rem .4rem .3rem .4rem;
-        border: 1px solid #7b746c;
-        border-radius: .3rem;
-        background-color: silver;
+    .close {   
+        display: none;
     }
 
     .menu:checked {
         .navbar {
             display: block;
+        }
+
+        .menu-open {
+            display: none;
+        }
+
+        .menu-close {   
+        display: block;
         }
     }
 
@@ -751,7 +762,7 @@ header .main .color {
         display: flex;
         flex-direction: column;
         height: 23rem;
-        width: 80%;
+        width: 90%;
         padding: 1rem;
         border-radius: 1rem;
         box-shadow: .5rem 1rem 3rem 0 rgba(0, 0, 0, 0.15);
