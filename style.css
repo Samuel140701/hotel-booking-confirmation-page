@@ -50,8 +50,13 @@ body {
     margin-left: auto;
 }
 
-.menu {
+ .menu {
+    height: 1.5rem;
     width: 1.5rem;
+    padding: .4rem .4rem .3rem .4rem;
+    border: 1px solid #7b746c;
+    border-radius: .3rem;
+    background-color: silver;
 }
 
 hr {
@@ -684,31 +689,12 @@ header .main .color {
         display: flex;
     }
 
-    .menu {
-        height: 1.5rem;
-        width: 1.5rem;
-        padding: .4rem .4rem .3rem .4rem;
-        border: 1px solid #7b746c;
-        border-radius: .3rem;
-        background-color: silver;
-    }
-
     .close {   
         display: none;
     }
 
-    .menu:checked {
-        .navbar {
-            display: block;
-        }
-
-        .menu-open {
-            display: none;
-        }
-
-        .menu-close {   
+    #nav-checkbox:checked ~ .navbar {
         display: block;
-        }
     }
 
     .nav-checkbox {
