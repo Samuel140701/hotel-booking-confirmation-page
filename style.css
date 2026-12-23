@@ -21,7 +21,7 @@ body {
 }
 
 .sidebar {
-    padding: 1rem;
+    padding: .9rem;
     height: 100%;
     border-right: 1px solid lightgray;
     grid-area: sidebar;
@@ -29,14 +29,29 @@ body {
 }
 
 .logo {
-    height: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
     width: 100%;
 }
 
-.logo img {
+.logo-img {
     height: 100%;
-    width: 100%;
+    width: 50%;
     object-fit: cover;
+    margin-right: auto;
+}
+
+#menu {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+}
+
+.menu {
+    width: 1.5rem;
 }
 
 hr {
@@ -51,7 +66,14 @@ nav {
 
 nav ul li {
     display: flex;
-    padding: .1rem;
+    padding: .3rem;
+}
+
+nav ul li:active {
+    border: 2px solid #b53611;
+    border-radius: .5rem;
+    padding: .4rem 0;
+    transition: cubic-bezier(0.95, 0.05, 0.795, 0.035);
 }
 
 nav ul li p {
@@ -184,6 +206,10 @@ header .main .color {
     cursor: pointer;
 }
 
+.cta-btn:active {
+    border: 2px solid #b53611;
+}
+
 .btn-1 {
     background-color: #fbf6f0;
     border: 1px solid lightgray;
@@ -204,14 +230,21 @@ header .main .color {
 }
 
 /*Main Flex 1*/
+.main-flex-a {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 .main-flex-1 {
     display: flex;
     flex-direction: row;
-    gap: 3rem;
-    /*justify-content: center;
-    align-items: center;*/
+    /*gap: 3rem;*/
+    justify-content: center;
+    align-items: center;
     padding: 1rem 0;
-    margin-bottom: 1rem;
+    margin-bottom: 0;
 }
 
 .card {
@@ -223,16 +256,16 @@ header .main .color {
     border-radius: 1rem;
     box-shadow: .5rem 1rem 3rem 0 rgba(0, 0, 0, 0.15);
     position: relative;
-    margin: 1rem 0;
+    margin: 0;
 }
 
 .booking {
     background-color: #fcfbf7;
     border: 1px solid lightgrey;
     font-size: 1rem;
-    z-index: 0;
-    left: 2rem;
-    transform: rotate(-2deg);
+    z-index: 1;
+    left: 5.4rem;
+    transform: rotate(-3deg);
 }
 
 .booking .top {
@@ -376,6 +409,11 @@ header .main .color {
     height: 1.7rem;
 }
 
+.sun {
+    position: relative;
+    z-index: 0;
+}
+
 .host-note {
     display: flex;
     flex-direction: column;
@@ -384,9 +422,10 @@ header .main .color {
     background: linear-gradient(to bottom left, #b85832 0%, #9b3f20 55%, #7e2e16 100%);
     color: #f9f3eb;
     scrollbar-width: none;
-    right: 2rem;
-    transform: rotate(2deg);
+    right: 5.4rem;
+    transform: rotate(3deg);
     padding-bottom: 1rem;
+    z-index: 2;
 }
 
 .host-note hr{
@@ -395,7 +434,6 @@ header .main .color {
     border: none;
     border-top: 1.5px dashed rgba(255, 255, 255, 0.35);
 }
-
 
 .host-note header {
     padding: .5rem 0 0 0;
@@ -434,6 +472,29 @@ header .main .color {
 
 .host-note .room .small {
     font-size: small;
+}
+
+.hover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    color: #7b746c;
+    font-weight: 600;
+    font-size: x-small;
+    gap: .5rem;
+    margin-bottom: 2rem;
+}
+
+.main-flex-1:hover {
+    gap: 1rem;
+    .booking {
+        transform: translateX(-5rem) rotate(5deg);
+    }
+
+    .host-note {
+        transform: translateX(5rem) rotate(-5deg);
+    }
 }
 
 /*Main Flex 2*/
@@ -585,12 +646,120 @@ header .main .color {
     font-family: "DM Sans", sans-serif;
 }
 
-.main-flex-2 .item-1 #box .box-1 span {
+.main-flex-2 .item-1 #box .box-1 button {
     border: 1px solid #c4c2c0;
     border-radius: 1rem;
-    padding: .01rem .2rem;
+    padding: .08rem .2rem;
     color: #7b746c;
     font-family: "DM Sans", sans-serif;
     font-size: xx-small;
+}
 
+.main-flex-2 .item-1 #box .box-1 button:active {
+    border: 1px solid #b53611;
+    transition: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@media (max-width: 768px) {
+    #grid-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    #menu {
+        display: block;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nav-checkbox {
+        display: none;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .flex-container header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        width: 100%;
+        height: fit-content;
+        padding: 0rem 1rem 0 1rem;
+    }
+
+    .btn {
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .cta-btn {
+        display: flex;
+        justify-content: center;
+        padding: .4rem 1.2rem;
+        border-radius: 1rem;
+        margin: 1rem 0 2rem 0;
+    }
+
+    .main-flex-1 {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        gap: .5rem;
+        margin-bottom: 2rem;
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        height: 23rem;
+        width: 100%;
+        padding: 1rem;
+        border-radius: 1rem;
+        box-shadow: .5rem 1rem 3rem 0 rgba(0, 0, 0, 0.15);
+        margin: 0;
+        position: static;
+    }
+
+    .booking {
+        transform: rotate(-1deg);
+    }
+
+    .sun {
+        display: none;
+    }
+
+    .host-note {
+        transform: rotate(1deg);
+    }
+
+    .hover {
+        display: none;
+    }
+
+    .main-flex-2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .main-flex-2 .item-1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 1rem;
+        height: 12.6rem;
+        width: 100%;
+        border: .1px solid lightgrey;
+        border-radius: 10px;
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
 }

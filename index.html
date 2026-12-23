@@ -21,10 +21,19 @@
 <body>
   <div id="grid-container">
     <div class="sidebar">
-      <div class="logo-img">
-        <img src="assets/images/logo.svg" alt="sun">
+      <div class="logo">
+        <img src="assets/images/logo.svg" alt="sun" class="logo-img">
+        <div id="menu">
+          <input type="checkbox" id="nav-checkbox" class="nav-checkbox">
+          <label for="nav-checkbox" class="nav-toggle">
+            <img src="assets/images/icon-menu.svg" alt="menu icon" class="menu open">
+            <img src="assets/images/icon-close.svg" alt="close-menu icon" class="menu close">
+          </label>
+        </div>
       </div>
+
       <hr>
+      
       <div class="navbar">
         <nav>
           <ul>
@@ -35,19 +44,19 @@
             <li><img src="assets/images/icon-mail.svg" alt=""><p>Messages</p></li>
           </ul>
         </nav>
-      </div>
-      <!-- Local weather -->
-      <div id="sidebar-footer">
-        <div id="weather">
-          <div class="day"><p>Today in Cassis</p></div>
-          <p class="temp">27°</p>
-          <p class="condition">Sunny · light breeze</p>
-        </div>
-        <div class="sidebar-footer">
-          <hr>
-          <p>Est. 1987</p>
-          <p>Maison Soleil · 12 Rue des Oliviers · Cassis</p>
-          <p>© 2026 Maison Soleil</p>
+        <!-- Local weather -->
+        <div id="sidebar-footer">
+          <div id="weather">
+            <div class="day"><p>Today in Cassis</p></div>
+            <p class="temp">27°</p>
+            <p class="condition">Sunny · light breeze</p>
+          </div>
+          <div class="sidebar-footer">
+            <hr>
+            <p>Est. 1987</p>
+            <p>Maison Soleil · 12 Rue des Oliviers · Cassis</p>
+            <p>© 2026 Maison Soleil</p>
+          </div>
         </div>
       </div>
       <!-- Sidebar ends -->
@@ -72,86 +81,90 @@
       <section class="main-flex">
         <!-- Main content starts -->
         <!-- Booking cards start -->
-        <section class="main-flex-1">
-          <div class="card booking">
-            <div class="top">
-              <div class="item-1">
-                <p class="grey">Receipt</p>
-                <p class="small"><i>№ &nbsp;</i>&nbsp;MS-2026</p>
+        <section class="main-flex-a">
+          <section class="main-flex-1">
+            <div class="card booking">
+              <div class="top">
+                <div class="item-1">
+                  <p class="grey">Receipt</p>
+                  <p class="small"><i>№ &nbsp;</i>&nbsp;MS-2026</p>
+                </div>
+                <div class="item-2">
+                  <p class="left">Your stay</p>
+                  <p class="small">0421-AH</p>
+                </div>
               </div>
-
-              <div class="item-2">
-                <p class="left">Your stay</p>
-                <p class="small">0421-AH</p>
+              <hr>
+              <div class="mid-top">
+                <div class="check-in">
+                  <p class="grey">Check in</p>
+                  <p class="large">25 Apr</p>
+                  <p class="white">Saturday · 15:00</p>
+                </div>
+                <div class="check-out">
+                  <p class="grey">Check out</p>
+                  <p class="large">29 Apr</p>
+                  <p class="white">Wednesday · 11:00</p>
+                </div>
               </div>
-            </div>
-
-            <hr>
-      
-            <div class="mid-top">
-              <div class="check-in">
-                <p class="grey">Check in</p>
-                <p class="large">25 Apr</p>
-                <p class="white">Saturday · 15:00</p>
+              <hr>
+              <!-- Receipt card -->
+              <div class="mid-bottom">
+                <div class="bills">
+                  <p>Room · La Garrigue · 4 nights</p>
+                  <p class="right">€ 620.00</p>
+                </div>
+                <div class="bills">
+                  <p> Breakfast · 2 guests</p>
+                  <p class="right">€ 96.00</p>
+                </div>
+                <div class="bills grey">
+                  <p>Tourist tax</p>
+                  <p class="right">€ 14.40</p>
+                </div>
               </div>
-              <div class="check-out">
-                <p class="grey">Check out</p>
-                <p class="large">29 Apr</p>
-                <p class="white">Wednesday · 11:00</p>
-              </div>
-            </div>
-
-            <hr>
-
-            <!-- Receipt card -->
-            <div class="mid-bottom">
-              <div class="bills">
-                <p>Room · La Garrigue · 4 nights</p>
-                <p class="right">€ 620.00</p>
-              </div>
-              <div class="bills">
-                <p> Breakfast · 2 guests</p>
-                <p class="right">€ 96.00</p>
-              </div>
-              <div class="bills grey">
-                <p>Tourist tax</p>
-                <p class="right">€ 14.40</p>
-              </div>
-            </div>
-
-            <hr>
-
-
-            <div class="bottom">
-              <div class="total">
-                <p class="left">Total paid</p>
-                <p class="right">€ 730.40</p>
-              </div>
-              <!--Barcode image-->
-              <div class="barcode">
-                <p class="left">Paid · Wise · GBP</p>
-                <img src="assets/images/icon-barcode.svg" alt="barcode" class="right">
+              <hr>
+              <div class="bottom">
+                <div class="total">
+                  <p class="left">Total paid</p>
+                  <p class="right">€ 730.40</p>
+                </div>
+                <!--Barcode image-->
+                <div class="barcode">
+                  <p class="left">Paid · Wise · GBP</p>
+                  <img src="assets/images/icon-barcode.svg" alt="barcode" class="right">
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="card host-note">
-            <!-- Note from host card -->
-             <hr>
-            <header>
-              <p>Welcome Card</p>
-              <img src="assets/images/icon-sun.svg" alt="sun icon">
-            </header>
-            <p class="gold"><i>A note from your host</i>,</p>
-            <p class="xlarge"><i>Margaux</i>.</p>
-            <p class="normal">We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.</p>
-            <div class="room">
-              <p class="small">Room</p>
-              <p class="large">La Garrigue</p>
+            <div class="sun">
+              <img src="assets/images/illustration-sun.svg" alt="sun illustration">
             </div>
-          </div>
-          <!-- Booking cards end -->
+            
+            <div class="card host-note">
+              <!-- Note from host card -->
+               <hr>
+              <header>
+                <p>Welcome Card</p>
+                <img src="assets/images/icon-sun.svg" alt="sun icon">
+              </header>
+              <p class="gold"><i>A note from your host</i>,</p>
+              <p class="xlarge"><i>Margaux</i>.</p>
+              <p class="normal">We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.</p>
+              <div class="room">
+                <p class="small">Room</p>
+                <p class="large">La Garrigue</p>
+              </div>
+            </div>
+            <!-- Booking cards end -->
+          </section>
         </section>
+
+        <div class="hover">
+          <img src="assets/images/icon-sparkle.svg" alt="">
+          <p>Hover to fan</p>
+          <img src="assets/images/icon-sparkle.svg" alt="">
+        </div>
       </section>
 
       <!-- Guest info row starts -->
@@ -195,7 +208,7 @@
                 <p class="left">Password</p>
                 <div class="box-1">
                   <p class="right">soleil-2026</p>
-                  <span>COPY</span>
+                  <button>COPY</button>
                 </div>
               </div>
           </div>
